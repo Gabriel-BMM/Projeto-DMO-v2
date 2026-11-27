@@ -6,6 +6,7 @@ import androidx.recyclerview.widget.RecyclerView
 import com.example.app_dmo.R
 import com.example.app_dmo.databinding.ItemTrailBinding
 import com.example.app_dmo.model.Trail
+import com.example.app_dmo.ui.showActivityType
 import com.example.app_dmo.util.ImageHelper
 
 // Adapter: ensina o RecyclerView a transformar cada Trail em uma linha da lista (item_trail.xml)
@@ -29,6 +30,7 @@ class TrailAdapter(
         holder.binding.textViewLocationCard.text = trail.location
         holder.binding.textViewDistanceCard.text =
             context.getString(R.string.trail_distance_format, trail.distanceKm)
+        holder.binding.textViewTypeCard.showActivityType(trail.activityType)
         ImageHelper.showImage(holder.binding.imageViewTrailCard, trail.imageUri)
 
         holder.itemView.setOnClickListener {
