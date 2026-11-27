@@ -41,7 +41,6 @@ A migração `MIGRATION_1_2` só acrescenta colunas e uma tabela. As trilhas ant
 
 - **Velocidade média (km/h)** = distância (km) ÷ (minutos ÷ 60). Ex.: 5 km em 30 min = 10 km/h.
 - **Calorias (estimativa)** = MET × peso (kg) × duração (h).
-- A fórmula `(MET × 3,5 × peso ÷ 200) × minutos` não é usada: ela resulta em um valor 5% maior que a anterior.
 - As calorias não são salvas. São calculadas ao abrir a atividade, com o **peso atual**.
 
 ### Valores de MET (`util/MetTable.kt`)
