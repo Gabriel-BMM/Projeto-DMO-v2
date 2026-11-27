@@ -1,12 +1,12 @@
 <resources>
     <!-- Idioma padrão: inglês. A tradução para português está em values-pt-rBR/strings.xml -->
-    <string name="app_name">Trail Diary</string>
+    <string name="app_name">Activity Diary</string>
 
     <!-- Tela principal -->
-    <string name="title_trails">My trails</string>
-    <string name="empty_list">No trails yet. Tap the button below to add your first one.</string>
-    <string name="button_add_trail">Add trail</string>
-    <string name="content_description_trail_image">Trail photo</string>
+    <string name="title_trails">My activities</string>
+    <string name="empty_list">No activities yet. Tap the button below to add your first one.</string>
+    <string name="button_add_trail">Add activity</string>
+    <string name="content_description_trail_image">Activity photo</string>
 
     <!-- Item da lista e tela de detalhes -->
     <string name="trail_distance_format">%1$.1f km</string>
@@ -17,25 +17,67 @@
     <string name="button_edit">Edit</string>
     <string name="button_delete">Delete</string>
     <string name="error_maps_not_found">No maps app found on this device.</string>
-    <string name="share_text_format">Check out this trail: %1$s\nLocation: %2$s\nDistance: %3$.1f km</string>
-    <string name="share_chooser_title">Share trail</string>
-    <string name="dialog_delete_title">Delete trail</string>
-    <string name="dialog_delete_message">Do you really want to delete this trail? This action cannot be undone.</string>
+    <string name="share_text_format">Check out my activity: %1$s\nType: %2$s\nLocation: %3$s\nDistance: %4$.1f km\nTime: %5$s\nAverage speed: %6$s\nCalories (estimate): %7$s</string>
+    <string name="share_chooser_title">Share activity</string>
+    <string name="dialog_delete_title">Delete activity</string>
+    <string name="dialog_delete_message">Do you really want to delete this activity? This action cannot be undone.</string>
     <string name="dialog_yes">Yes</string>
     <string name="dialog_cancel">Cancel</string>
-    <string name="toast_trail_deleted">Trail deleted.</string>
+    <string name="toast_trail_deleted">Activity deleted.</string>
 
     <!-- Tela de cadastro -->
-    <string name="title_new_trail">New trail</string>
-    <string name="title_edit_trail">Edit trail</string>
-    <string name="hint_name">Trail name</string>
+    <string name="title_new_trail">New activity</string>
+    <string name="title_edit_trail">Edit activity</string>
+    <string name="hint_name">Activity name</string>
     <string name="hint_location">Location (city, park...)</string>
-    <string name="hint_description">Description</string>
+    <string name="hint_description">Description (optional)</string>
     <string name="hint_distance">Distance (km)</string>
-    <string name="hint_altitude">Maximum altitude (m)</string>
-    <string name="button_choose_image">Choose photo</string>
+    <string name="hint_altitude">Maximum altitude in m (optional)</string>
+    <string name="button_choose_image">Choose photo (optional)</string>
     <string name="button_save">Save</string>
-    <string name="error_name_required">Enter the trail name.</string>
-    <string name="error_location_required">Enter the trail location.</string>
-    <string name="toast_trail_saved">Trail saved.</string>
+    <string name="error_name_required">Enter the activity name.</string>
+    <string name="error_location_required">Enter the activity location.</string>
+    <string name="toast_trail_saved">Activity saved.</string>
+
+    <!-- Modalidades -->
+    <string name="label_activity_type">Activity type</string>
+    <string name="activity_type_walking">Walking</string>
+    <string name="activity_type_running">Running</string>
+    <string name="activity_type_cycling">Cycling</string>
+    <string name="dialog_choose_activity_title">Choose the activity type</string>
+
+    <!-- Tempo e nível de esforço -->
+    <string name="label_duration">Time spent</string>
+    <string name="hint_hours">Hours</string>
+    <string name="hint_minutes">Minutes (0-59)</string>
+    <string name="label_effort">Effort level</string>
+    <string name="effort_light">Light</string>
+    <string name="effort_moderate">Moderate</string>
+    <string name="effort_high">High</string>
+    <string name="error_type_required">Choose the activity type.</string>
+    <string name="error_distance_invalid">Enter a distance greater than zero.</string>
+    <string name="error_duration_invalid">Enter a time greater than zero, with minutes from 0 to 59.</string>
+    <string name="error_effort_required">Choose the effort level.</string>
+
+    <!-- Detalhes e cálculos -->
+    <string name="duration_minutes_format">%1$d min</string>
+    <string name="duration_hours_minutes_format">%1$d h %2$02d min</string>
+    <string name="speed_format">%1$.1f km/h</string>
+    <string name="calories_format">about %1$d kcal</string>
+    <string name="detail_duration_format">Time: %1$s</string>
+    <string name="detail_speed_format">Average speed: %1$s</string>
+    <string name="detail_calories_format">Calories (estimate): %1$s</string>
+    <string name="detail_effort_format">Effort level: %1$s</string>
+    <string name="value_not_informed">not informed</string>
+    <string name="value_not_available">not available</string>
+    <string name="hint_missing_activity_data">Tap Edit and fill in the time and effort level to see all calculations.</string>
+    <string name="hint_missing_weight">Add your weight on the main screen to estimate calories.</string>
+
+    <!-- Peso do usuário -->
+    <string name="button_weight">My weight</string>
+    <string name="dialog_weight_title">Your weight</string>
+    <string name="dialog_weight_message">Used only to estimate calories. It is saved on the device and you can change it at any time.</string>
+    <string name="hint_weight">Weight (kg)</string>
+    <string name="error_weight_invalid">Enter a weight between 20 and 350 kg.</string>
+    <string name="toast_weight_saved">Weight saved.</string>
 </resources>

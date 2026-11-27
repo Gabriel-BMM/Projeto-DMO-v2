@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícone de ciclismo (bicicleta). A cor final é aplicada por tint no código. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="18dp"
+    android:height="18dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M5.5,16m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0M18.5,16m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0M5.5,16L9,9L16,9L12,16L5.5,16M9,9L12,16M18.5,16L15,6L12.5,6M7.5,7.5L10.5,7.5"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

@@ -16,4 +16,8 @@
     <color name="placeholder_mountain_back">#FF4A6B4E</color>
     <color name="placeholder_mountain_front">#FF35523A</color>
     <color name="placeholder_ground">#FF273D2B</color>
+    <!-- Cores do indicador de cada modalidade -->
+    <color name="activity_walking">#FF81C784</color>
+    <color name="activity_running">#FFFFB74D</color>
+    <color name="activity_cycling">#FF90CAF9</color>
 </resources>

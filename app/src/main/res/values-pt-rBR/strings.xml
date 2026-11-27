@@ -1,12 +1,12 @@
 <resources>
     <!-- Português do Brasil: usado automaticamente quando o celular está em pt-BR -->
-    <string name="app_name">Diário de Trilhas</string>
+    <string name="app_name">Diário de Atividades</string>
 
     <!-- Tela principal -->
-    <string name="title_trails">Minhas trilhas</string>
-    <string name="empty_list">Nenhuma trilha ainda. Toque no botão abaixo para adicionar a primeira.</string>
-    <string name="button_add_trail">Adicionar trilha</string>
-    <string name="content_description_trail_image">Foto da trilha</string>
+    <string name="title_trails">Minhas atividades</string>
+    <string name="empty_list">Nenhuma atividade ainda. Toque no botão abaixo para adicionar a primeira.</string>
+    <string name="button_add_trail">Adicionar atividade</string>
+    <string name="content_description_trail_image">Foto da atividade</string>
 
     <!-- Item da lista e tela de detalhes -->
     <string name="trail_distance_format">%1$.1f km</string>
@@ -17,25 +17,67 @@
     <string name="button_edit">Editar</string>
     <string name="button_delete">Excluir</string>
     <string name="error_maps_not_found">Nenhum aplicativo de mapas encontrado neste aparelho.</string>
-    <string name="share_text_format">Veja esta trilha: %1$s\nLocal: %2$s\nDistância: %3$.1f km</string>
-    <string name="share_chooser_title">Compartilhar trilha</string>
-    <string name="dialog_delete_title">Excluir trilha</string>
-    <string name="dialog_delete_message">Deseja realmente excluir esta trilha? Esta ação não pode ser desfeita.</string>
+    <string name="share_text_format">Veja minha atividade: %1$s\nModalidade: %2$s\nLocal: %3$s\nDistância: %4$.1f km\nTempo: %5$s\nVelocidade média: %6$s\nCalorias (estimativa): %7$s</string>
+    <string name="share_chooser_title">Compartilhar atividade</string>
+    <string name="dialog_delete_title">Excluir atividade</string>
+    <string name="dialog_delete_message">Deseja realmente excluir esta atividade? Esta ação não pode ser desfeita.</string>
     <string name="dialog_yes">Sim</string>
     <string name="dialog_cancel">Cancelar</string>
-    <string name="toast_trail_deleted">Trilha excluída.</string>
+    <string name="toast_trail_deleted">Atividade excluída.</string>
 
     <!-- Tela de cadastro -->
-    <string name="title_new_trail">Nova trilha</string>
-    <string name="title_edit_trail">Editar trilha</string>
-    <string name="hint_name">Nome da trilha</string>
+    <string name="title_new_trail">Nova atividade</string>
+    <string name="title_edit_trail">Editar atividade</string>
+    <string name="hint_name">Nome da atividade</string>
     <string name="hint_location">Local (cidade, parque...)</string>
-    <string name="hint_description">Descrição</string>
+    <string name="hint_description">Descrição (opcional)</string>
     <string name="hint_distance">Distância (km)</string>
-    <string name="hint_altitude">Altitude máxima (m)</string>
-    <string name="button_choose_image">Escolher foto</string>
+    <string name="hint_altitude">Altitude máxima em m (opcional)</string>
+    <string name="button_choose_image">Escolher foto (opcional)</string>
     <string name="button_save">Salvar</string>
-    <string name="error_name_required">Informe o nome da trilha.</string>
-    <string name="error_location_required">Informe o local da trilha.</string>
-    <string name="toast_trail_saved">Trilha salva.</string>
+    <string name="error_name_required">Informe o nome da atividade.</string>
+    <string name="error_location_required">Informe o local da atividade.</string>
+    <string name="toast_trail_saved">Atividade salva.</string>
+
+    <!-- Modalidades -->
+    <string name="label_activity_type">Modalidade</string>
+    <string name="activity_type_walking">Caminhada</string>
+    <string name="activity_type_running">Corrida</string>
+    <string name="activity_type_cycling">Ciclismo</string>
+    <string name="dialog_choose_activity_title">Escolha a modalidade</string>
+
+    <!-- Tempo e nível de esforço -->
+    <string name="label_duration">Tempo gasto</string>
+    <string name="hint_hours">Horas</string>
+    <string name="hint_minutes">Minutos (0-59)</string>
+    <string name="label_effort">Nível de esforço</string>
+    <string name="effort_light">Leve</string>
+    <string name="effort_moderate">Moderado</string>
+    <string name="effort_high">Alto</string>
+    <string name="error_type_required">Escolha a modalidade.</string>
+    <string name="error_distance_invalid">Informe uma distância maior que zero.</string>
+    <string name="error_duration_invalid">Informe um tempo maior que zero, com minutos de 0 a 59.</string>
+    <string name="error_effort_required">Escolha o nível de esforço.</string>
+
+    <!-- Detalhes e cálculos -->
+    <string name="duration_minutes_format">%1$d min</string>
+    <string name="duration_hours_minutes_format">%1$d h %2$02d min</string>
+    <string name="speed_format">%1$.1f km/h</string>
+    <string name="calories_format">cerca de %1$d kcal</string>
+    <string name="detail_duration_format">Tempo: %1$s</string>
+    <string name="detail_speed_format">Velocidade média: %1$s</string>
+    <string name="detail_calories_format">Calorias (estimativa): %1$s</string>
+    <string name="detail_effort_format">Nível de esforço: %1$s</string>
+    <string name="value_not_informed">não informado</string>
+    <string name="value_not_available">não disponível</string>
+    <string name="hint_missing_activity_data">Toque em Editar e preencha o tempo e o nível de esforço para ver todos os cálculos.</string>
+    <string name="hint_missing_weight">Informe seu peso na tela principal para estimar as calorias.</string>
+
+    <!-- Peso do usuário -->
+    <string name="button_weight">Meu peso</string>
+    <string name="dialog_weight_title">Seu peso</string>
+    <string name="dialog_weight_message">Usado apenas para estimar as calorias. Fica salvo no aparelho e você pode alterar quando quiser.</string>
+    <string name="hint_weight">Peso (kg)</string>
+    <string name="error_weight_invalid">Informe um peso entre 20 e 350 kg.</string>
+    <string name="toast_weight_saved">Peso salvo.</string>
 </resources>
