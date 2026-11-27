@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Tema CLARO. As versões do tema escuro ficam em res/values-night/colors.xml -->
+    <color name="primary">#FF2E7D32</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="background">#FFF4F6F1</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="stroke">#FFC8CCC4</color>
+    <color name="text_primary">#FF1B1C1A</color>
+    <color name="text_secondary">#FF5B6058</color>
+    <color name="delete">#FFB3261E</color>
+    <color name="on_delete">#FFFFFFFF</color>
+
+    <!-- Cores da imagem padrão (ic_trail_placeholder) -->
+    <color name="placeholder_sky">#FFDCE8D5</color>
+    <color name="placeholder_sun">#FFF2C94C</color>
+    <color name="placeholder_mountain_back">#FF7BA37E</color>
+    <color name="placeholder_mountain_front">#FF4F7F53</color>
+    <color name="placeholder_ground">#FF3C6341</color>
+</resources>

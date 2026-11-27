@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema do app no modo ESCURO. Os nomes das cores são os mesmos, mas os valores vêm de values-night/colors.xml -->
+    <style name="Base.Theme.App_dmo" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+        <item name="colorError">@color/delete</item>
+        <item name="android:colorBackground">@color/background</item>
+    </style>
+</resources>

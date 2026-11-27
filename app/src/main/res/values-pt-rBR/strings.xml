@@ -1,0 +1,41 @@
+<resources>
+    <!-- Português do Brasil: usado automaticamente quando o celular está em pt-BR -->
+    <string name="app_name">Diário de Trilhas</string>
+
+    <!-- Tela principal -->
+    <string name="title_trails">Minhas trilhas</string>
+    <string name="empty_list">Nenhuma trilha ainda. Toque no botão abaixo para adicionar a primeira.</string>
+    <string name="button_add_trail">Adicionar trilha</string>
+    <string name="content_description_trail_image">Foto da trilha</string>
+
+    <!-- Item da lista e tela de detalhes -->
+    <string name="trail_distance_format">%1$.1f km</string>
+    <string name="trail_location_format">Local: %1$s</string>
+    <string name="trail_altitude_format">Altitude máxima: %1$d m</string>
+    <string name="button_open_maps">Abrir no mapa</string>
+    <string name="button_share">Compartilhar</string>
+    <string name="button_edit">Editar</string>
+    <string name="button_delete">Excluir</string>
+    <string name="error_maps_not_found">Nenhum aplicativo de mapas encontrado neste aparelho.</string>
+    <string name="share_text_format">Veja esta trilha: %1$s\nLocal: %2$s\nDistância: %3$.1f km</string>
+    <string name="share_chooser_title">Compartilhar trilha</string>
+    <string name="dialog_delete_title">Excluir trilha</string>
+    <string name="dialog_delete_message">Deseja realmente excluir esta trilha? Esta ação não pode ser desfeita.</string>
+    <string name="dialog_yes">Sim</string>
+    <string name="dialog_cancel">Cancelar</string>
+    <string name="toast_trail_deleted">Trilha excluída.</string>
+
+    <!-- Tela de cadastro -->
+    <string name="title_new_trail">Nova trilha</string>
+    <string name="title_edit_trail">Editar trilha</string>
+    <string name="hint_name">Nome da trilha</string>
+    <string name="hint_location">Local (cidade, parque...)</string>
+    <string name="hint_description">Descrição</string>
+    <string name="hint_distance">Distância (km)</string>
+    <string name="hint_altitude">Altitude máxima (m)</string>
+    <string name="button_choose_image">Escolher foto</string>
+    <string name="button_save">Salvar</string>
+    <string name="error_name_required">Informe o nome da trilha.</string>
+    <string name="error_location_required">Informe o local da trilha.</string>
+    <string name="toast_trail_saved">Trilha salva.</string>
+</resources>

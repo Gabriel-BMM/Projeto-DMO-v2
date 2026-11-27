@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema ESCURO: mesmos nomes de cor do tema claro, com valores diferentes -->
+    <color name="primary">#FF81C784</color>
+    <color name="on_primary">#FF00390F</color>
+    <color name="background">#FF121412</color>
+    <color name="surface">#FF1E211D</color>
+    <color name="stroke">#FF3D443B</color>
+    <color name="text_primary">#FFE6E9E3</color>
+    <color name="text_secondary">#FFA9AFA5</color>
+    <color name="delete">#FFF2B8B5</color>
+    <color name="on_delete">#FF601410</color>
+
+    <color name="placeholder_sky">#FF26302A</color>
+    <color name="placeholder_sun">#FFD9B84A</color>
+    <color name="placeholder_mountain_back">#FF4A6B4E</color>
+    <color name="placeholder_mountain_front">#FF35523A</color>
+    <color name="placeholder_ground">#FF273D2B</color>
+</resources>

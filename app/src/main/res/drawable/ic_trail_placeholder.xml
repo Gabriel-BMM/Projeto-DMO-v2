@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Imagem padrão (montanhas) usada quando a trilha não tem foto -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path
+        android:fillColor="@color/placeholder_sky"
+        android:pathData="M0,0h200v200h-200z" />
+    <path
+        android:fillColor="@color/placeholder_sun"
+        android:pathData="M150,50m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0" />
+    <path
+        android:fillColor="@color/placeholder_mountain_back"
+        android:pathData="M60,170L120,70L150,115L170,90L200,170Z" />
+    <path
+        android:fillColor="@color/placeholder_mountain_front"
+        android:pathData="M0,170L55,90L110,170Z" />
+    <path
+        android:fillColor="@color/placeholder_ground"
+        android:pathData="M0,170h200v30h-200z" />
+</vector>

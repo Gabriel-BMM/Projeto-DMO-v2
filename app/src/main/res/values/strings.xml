@@ -1,0 +1,41 @@
+<resources>
+    <!-- Idioma padrão: inglês. A tradução para português está em values-pt-rBR/strings.xml -->
+    <string name="app_name">Trail Diary</string>
+
+    <!-- Tela principal -->
+    <string name="title_trails">My trails</string>
+    <string name="empty_list">No trails yet. Tap the button below to add your first one.</string>
+    <string name="button_add_trail">Add trail</string>
+    <string name="content_description_trail_image">Trail photo</string>
+
+    <!-- Item da lista e tela de detalhes -->
+    <string name="trail_distance_format">%1$.1f km</string>
+    <string name="trail_location_format">Location: %1$s</string>
+    <string name="trail_altitude_format">Max. altitude: %1$d m</string>
+    <string name="button_open_maps">Open in maps</string>
+    <string name="button_share">Share</string>
+    <string name="button_edit">Edit</string>
+    <string name="button_delete">Delete</string>
+    <string name="error_maps_not_found">No maps app found on this device.</string>
+    <string name="share_text_format">Check out this trail: %1$s\nLocation: %2$s\nDistance: %3$.1f km</string>
+    <string name="share_chooser_title">Share trail</string>
+    <string name="dialog_delete_title">Delete trail</string>
+    <string name="dialog_delete_message">Do you really want to delete this trail? This action cannot be undone.</string>
+    <string name="dialog_yes">Yes</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="toast_trail_deleted">Trail deleted.</string>
+
+    <!-- Tela de cadastro -->
+    <string name="title_new_trail">New trail</string>
+    <string name="title_edit_trail">Edit trail</string>
+    <string name="hint_name">Trail name</string>
+    <string name="hint_location">Location (city, park...)</string>
+    <string name="hint_description">Description</string>
+    <string name="hint_distance">Distance (km)</string>
+    <string name="hint_altitude">Maximum altitude (m)</string>
+    <string name="button_choose_image">Choose photo</string>
+    <string name="button_save">Save</string>
+    <string name="error_name_required">Enter the trail name.</string>
+    <string name="error_location_required">Enter the trail location.</string>
+    <string name="toast_trail_saved">Trail saved.</string>
+</resources>
