@@ -11,7 +11,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.App_dmo">
 
-        <!-- Tela principal (lista de trilhas): é a primeira a abrir -->
+        <!-- Tela principal (lista de atividades): é a primeira a abrir -->
         <activity
             android:name=".ui.MainActivity"
             android:exported="true">
