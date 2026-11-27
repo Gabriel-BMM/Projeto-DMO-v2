@@ -26,8 +26,6 @@ Desenvolvido em **Kotlin**, com **ViewBinding**, **RecyclerView**, **Room** e **
 | `ui` | `MainActivity`, `CadastroActivity`, `TrailDetailActivity`, `WeightDialog`, `ActivityLabels`, `ActivityTypeBadge`, `IntentKeys` |
 | `util` | `MetTable`, `ActivityCalculator`, `DurationFormatter` e `ImageHelper` |
 
-Os nomes `Trail`, `TrailDao`, `TrailAdapter`, `TrailDetailActivity`, a tabela `trails` e o banco `trails.db` foram mantidos.
-
 ## Banco de dados (versão 2)
 
 | Tabela | Colunas |
