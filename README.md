@@ -26,14 +26,13 @@ Desenvolvido em **Kotlin**, com **ViewBinding**, **RecyclerView**, **Room** e **
 | `ui` | `MainActivity`, `CadastroActivity`, `TrailDetailActivity`, `WeightDialog`, `ActivityLabels`, `ActivityTypeBadge`, `IntentKeys` |
 | `util` | `MetTable`, `ActivityCalculator`, `DurationFormatter` e `ImageHelper` |
 
-## Banco de dados (versão 2)
+## Banco de dados
 
 | Tabela | Colunas |
 |---|---|
 | `trails` | `id`, `name`, `location`, `description`, `distanceKm`, `maxAltitudeMeters`, `imageUri` e as novas `activityType` (texto, padrão `WALKING`), `durationMinutes` (inteiro, aceita nulo) e `effortLevel` (texto, aceita nulo) |
 | `user_settings` | `id` (sempre 1) e `weightKg` |
 
-A migração `MIGRATION_1_2` só acrescenta colunas e uma tabela. As trilhas antigas viram **caminhadas**, com tempo e esforço "não informados" até serem editadas.
 
 ## Cálculos
 
