@@ -42,7 +42,7 @@ Desenvolvido em **Kotlin**, com **ViewBinding**, **RecyclerView**, **Room** e **
 
 ### Valores de MET (`util/MetTable.kt`)
 
-Fonte: [2024 Adult Compendium of Physical Activities](https://pacompendium.com) (adultos de 19 a 59 anos). Código entre parênteses.
+Fonte: [2024 Adult Compendium of Physical Activities](https://pacompendium.com) (adultos de 19 a 59 anos).
 A associação entre os três níveis do app e as faixas do Compendium é uma escolha deste projeto, e o esforço é relativo a cada modalidade.
 
 | Modalidade | Leve | Moderado | Alto |
